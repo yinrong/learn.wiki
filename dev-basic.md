@@ -12,6 +12,8 @@
     pwd
     ```
 1. 学习常用的Shell命令：http://www.jianshu.com/p/c001e145a7d6
+1. 其他shell参考文档（初次学习，可以跳过本小节）：
+    * awk http://coolshell.cn/articles/9070.html
 
 ## git
 1. 在浏览器中打开 http://github.com
