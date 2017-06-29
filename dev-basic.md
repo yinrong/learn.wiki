@@ -29,9 +29,10 @@ git clone <粘贴clone url>
 
 ## vim
 学习Vim基本用法: http://www.jianshu.com/p/5fdcff011e64
+
 你可以用vim打以下文件，进行练习
 ```sh
-vim ~/node-sql/lib/Connection.js
+vim ~/node-sqlx/lib/Connection.js
 ```
 
 # NodeJS
