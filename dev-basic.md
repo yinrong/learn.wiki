@@ -59,6 +59,12 @@ Buildin对象
 * async中的each, eachSeries, waterfall, parallel: https://caolan.github.io/async/docs.html#waterfall
 * request基本用法：https://github.com/request/request
 
+# 测试
+## 背景
+https://www.toptal.com/freelance/your-boss-won-t-appreciate-tdd-try-bdd
+## 惯例
+使用mocha，进行BDD测试，对自己写过的代码的外部接口进行测试。
+
 # 数据库
 1. 掌握mysql数据库的以下操作create table,select,select+join,insert,update,delete
 1. 掌握mongodb的以下操作find, insert, update, delete
