@@ -42,7 +42,7 @@
    
    如果`master`上产生了新的改动，你需要把它拉取到自己的分支上。
    ```sh
-   git git pull --rebase origin master
+   git pull --rebase origin master
    ```
    
    修改代码后，继续提交。
