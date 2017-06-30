@@ -26,7 +26,7 @@
     ```
     如果提示git没有安装，请按照提示安装操作。
 
-1.（第一次学习可以跳过这一步），进行实际工作前，你还需要阅读：[GIT Workflow](https://github.com/yinrong/learn/wiki/git-workflow)
+1. （第一次学习可以跳过这一步），进行实际工作前，你还需要阅读：[GIT Workflow](https://github.com/yinrong/learn/wiki/git-workflow)
 
 ## vim
 学习Vim基本用法: http://www.jianshu.com/p/5fdcff011e64
