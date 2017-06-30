@@ -12,7 +12,7 @@
     pwd
     ```
 1. 学习常用的Shell命令：http://www.jianshu.com/p/c001e145a7d6
-1. 其他shell参考文档（初次学习，可以跳过本小节）：
+1. （初次学习可以跳过这一步）其他shell参考文档：
     * awk http://coolshell.cn/articles/9070.html
 
 ## git
@@ -26,15 +26,17 @@
     ```
     如果提示git没有安装，请按照提示安装操作。
 
-1. （第一次学习可以跳过这一步），进行实际工作前，你还需要阅读：[GIT Workflow](https://github.com/yinrong/learn/wiki/git-workflow)
+1. （初次学习可以跳过这一步），进行实际工作前，你还需要阅读：[GIT Workflow](https://github.com/yinrong/learn/wiki/git-workflow)
 
 ## vim
 学习Vim基本用法: http://www.jianshu.com/p/5fdcff011e64
 
-你可以用vim打以下文件，进行练习
+你可以用vim打以下文件，进行练习。
+
 ```sh
 vim ~/node-sqlx/lib/Connection.js
 ```
+如果可以正常的写代码即可继续下一步的学习了。
 
 # NodeJS
 ## 介绍
