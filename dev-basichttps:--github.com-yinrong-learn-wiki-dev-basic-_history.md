@@ -62,8 +62,12 @@ Buildin对象
 # 测试
 ## 背景
 https://www.toptal.com/freelance/your-boss-won-t-appreciate-tdd-try-bdd
+
+![](http://images0.cnblogs.com/blog2015/556811/201506/091634275515002.png)
+
 ## 惯例
 使用mocha，进行BDD测试，对自己写过的代码的外部接口进行测试。
+
 
 # 数据库
 1. 掌握mysql数据库的以下操作create table,select,select+join,insert,update,delete
