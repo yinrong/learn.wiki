@@ -21,11 +21,12 @@
 1. 点击Fork
 1. 复制项目的clone url
 1. 代码clone到本地
-```sh
-git clone <粘贴clone url>
-```
-请按照提示安装git工具
-1.（第一次学习可以跳过本小节），进行实际工作前，再阅读：
+    ```sh
+    git clone http://xxx.com/xxx/xxx
+    ```
+    如果提示git没有安装，请按照提示安装操作。
+
+1.（第一次学习可以跳过这一步），进行实际工作前，你还需要阅读：[GIT Workflow](https://github.com/yinrong/learn/wiki/git-workflow)
 
 ## vim
 学习Vim基本用法: http://www.jianshu.com/p/5fdcff011e64
